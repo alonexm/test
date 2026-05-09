@@ -1,0 +1,10 @@
+[server]
+port = 8510
+address = "0.0.0.0"
+headless = true
+enableXsrfProtection = false
+enableCORS = false
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false

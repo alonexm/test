@@ -1,0 +1,88 @@
+############################
+# Python 相关
+############################
+
+# 编译产生的文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C 扩展
+*.so
+
+# 安装打包相关
+.Python
+build/
+dist/
+*.egg-info/
+*.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+venv-*/  # virtualenv/pyenv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Jupyter
+.ipynb_checkpoints
+
+# 类型检查器
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+############################
+# 编辑器 & IDE
+############################
+
+# VS Code
+.cursor/
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+############################
+# 日志 & 历史
+############################
+
+# 日志文件
+logs/
+*.log
+
+# 命令历史
+.history/
+
+
+############################
+# 前端/Node 项目相关
+############################
+
+node_modules/
+dist/
+
+############################
+# 其他临时文件夹
+############################
+
+migrations/
+temp/
+
+############################
+# 构建工具文件
+############################
+
+config/
+script/
+template/
+utils/
